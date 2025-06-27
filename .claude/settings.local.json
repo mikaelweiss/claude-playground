@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(gcl:*)",
+      "Bash(git clone:*)",
+      "Bash(git checkout:*)",
+      "Bash(git pull:*)",
+      "Bash(claude -p \"You are a master iOS app developer working on the Strive project. Complete this task following these steps:\n\n1. Clone the repository: git clone https://github.com/mikaelweiss/strive\n2. Switch to dev branch: git checkout dev\n3. Create feature branch: git checkout -b feature/empty-line-change\n4. Implement the requested feature/fix\n5. Throughout development, update ''../progress.md'' with your progress\n6. When complete, create and push a pull request\n\nTask: Make an empty line change to any file in the repository\")",
+      "Bash(ls:*)",
+      "Bash(claude -p \"You are a master iOS app developer working on the Strive project. Complete this task following these steps:\n\n1. Clone the repository: git clone https://github.com/mikaelweiss/strive\n2. Switch to dev branch: git checkout dev\n3. Create feature branch: git checkout -b feature/empty-line-change\n4. Implement the requested feature/fix\n5. Throughout development, update '../progress.md' with your progress\n6. When complete, create and push a pull request\n\nTask: Make an empty line change to any file in the repository\")",
+      "Bash(./delegate-task.sh:*)"
+    ],
+    "deny": []
+  }
+}
