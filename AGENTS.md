@@ -16,4 +16,4 @@ The only exception: edit this file directly when asked to change the delegation 
 
 ## Progress tracking
 
-When asked about progress, run `jobs` to see running instances, read each task directory's `progress.md`, and summarize completed, in-progress, and pending work.
+When asked about progress, check whether each task's `.claude_pid` is still running (`ps -p`), read each task directory's `progress.md`, and summarize completed, in-progress, and pending work.
